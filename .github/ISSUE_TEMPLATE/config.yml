@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Live App (AyurvedaDaily)"
+    url: "https://ayurvedadaily.vercel.app/"
+    about: "Visit the live AyurvedaDaily web application"

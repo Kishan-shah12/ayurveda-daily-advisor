@@ -1,0 +1,78 @@
+name: "Bug Report"
+description: "Report a bug or unexpected behavior in AyurvedaDaily"
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please fill out the details below so we can reproduce and fix it quickly.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: "What happened?"
+      description: "A clear, concise description of the bug."
+      placeholder: "e.g., The Dosha Quiz submit button becomes unresponsive after answering question 10."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Affected Area"
+      description: "Which part of AyurvedaDaily is affected?"
+      options:
+        - "Home / Navigation"
+        - "Dosha Quiz"
+        - "Ayurvedic Remedies"
+        - "Herbs Guide"
+        - "Daily Routine (Dinacharya)"
+        - "Symptom Checker"
+        - "AI Wellness Chat / API"
+        - "UI / Styling / Responsiveness"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to Reproduce"
+      description: "How can we see this issue ourselves?"
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. Scroll down to '...'
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected vs. Actual Behavior"
+      description: "What did you expect to happen, and what actually happened?"
+      placeholder: "Expected: ... \nActual: ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Environment"
+      description: "Browser, OS, and device details (if applicable)."
+      placeholder: |
+        - OS: e.g., macOS 15 / Windows 11 / iOS 18
+        - Browser: e.g., Chrome 130 / Safari 18
+        - Device: e.g., Desktop / Mobile
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots or Logs"
+      description: "Drag and drop screenshots, screen recordings, or console error logs if helpful."
+    validations:
+      required: false

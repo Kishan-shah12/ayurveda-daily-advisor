@@ -1,0 +1,58 @@
+name: "Feature Request"
+description: "Suggest a new feature, enhancement, or improvement"
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **AyurvedaDaily** even better? We'd love to hear it!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or Motivation"
+      description: "What user need or pain point does this feature address?"
+      placeholder: "e.g., Users want to export their daily Dinacharya routine to a calendar."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Proposed Solution"
+      description: "Describe how you envision this feature working."
+      placeholder: "Add an 'Export to .ics' button on the Daily Routine page..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Related Area"
+      options:
+        - "Dosha Quiz"
+        - "Ayurvedic Remedies"
+        - "Herbs Guide"
+        - "Daily Routine (Dinacharya)"
+        - "Symptom Checker"
+        - "AI Wellness Chat / API"
+        - "UI / UX & Accessibility"
+        - "New Section / Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives Considered"
+      description: "Any other approaches or workarounds you've thought about?"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: "Contribution"
+      options:
+        - label: "I would like to work on a PR for this feature"
