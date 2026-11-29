@@ -123,6 +123,7 @@ AyurvedaDaily/
 ├── package.json                # Project dependencies and run scripts
 ├── CONTRIBUTING.md            # Guidelines for community contributions
 ├── CONTRIBUTORS.md            # Contributor directory & attribution rights
+├── SECURITY.md                # Security policy & vulnerability reporting
 ├── LICENSE                     # MIT License specification
 └── README.md                   # Project documentation
 ```
@@ -164,6 +165,7 @@ npm run dev:api
 
 ## 🔒 Security & Privacy
 
+- **Security Policy:** For full details, response SLAs, and vulnerability reporting procedures, see [**SECURITY.md**](file:///Users/kishansah/Ayruveda/SECURITY.md).
 - **API Key Protection:** The client bundle never exposes your Google Gemini API key. All AI queries pass through a dedicated Node.js backend proxy.
 - **Privacy-First Storage:** User Dosha profiles and quiz answers are stored strictly in client-side `localStorage`, ensuring personal health information stays on your device.
 

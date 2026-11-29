@@ -53,7 +53,7 @@ This Code of Conduct applies within all project spaces—including GitHub issues
 
 ## Reporting & Enforcement
 
-If you experience or witness abusive, harassing, or otherwise unacceptable behavior, please report it to the project team at **[INSERT CONTACT EMAIL]**.
+If you experience or witness abusive, harassing, or otherwise unacceptable behavior, please report it to the project team at **kishansah574@gmail.com.com**.
 
 All complaints will be reviewed and investigated promptly, fairly, and confidentially. Maintainers are obligated to respect the privacy and security of the reporter of any incident.
 
